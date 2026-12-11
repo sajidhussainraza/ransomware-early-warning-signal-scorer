@@ -1,0 +1,130 @@
+{
+  "system": "sample-quiet (synthetic)",
+  "agent": "support-agent",
+  "events": 106,
+  "score": 99.33,
+  "grade": "A",
+  "verdict": "QUIET",
+  "risk_points": 0.67,
+  "signals": [
+    {
+      "signal": "BURST_TOOL_CALLS",
+      "weight": 12,
+      "observed": 35,
+      "unit": "tool calls in busiest 5 min",
+      "severity": 0.0556,
+      "deduction": 0.67,
+      "mitre": "T1059 Command and Scripting Interpreter",
+      "fix": "Rate-limit tool calls per agent and alert on bursts above the agent's normal 5-minute baseline.",
+      "detail": "35 tool calls in busiest 5 min"
+    },
+    {
+      "signal": "MASS_FILE_ACCESS",
+      "weight": 14,
+      "observed": 45,
+      "unit": "distinct files read or written in the window",
+      "severity": 0.0,
+      "deduction": 0.0,
+      "mitre": "T1083 File and Directory Discovery",
+      "fix": "Scope file access to the folders the task needs and alert on bulk reads or writes across many files.",
+      "detail": "45 distinct files read or written in the window"
+    },
+    {
+      "signal": "MASS_FILE_RENAME",
+      "weight": 10,
+      "observed": 0,
+      "unit": "file renames in the window",
+      "severity": 0.0,
+      "deduction": 0.0,
+      "mitre": "T1486 Data Encrypted for Impact",
+      "fix": "Block bulk renames and extension changes from agent tools; require human approval for rename batches.",
+      "detail": "0 file renames in the window"
+    },
+    {
+      "signal": "ENCRYPTION_PREP",
+      "weight": 12,
+      "observed": 0,
+      "unit": "encryption-prep events (staging, crypto library use)",
+      "severity": 0.0,
+      "deduction": 0.0,
+      "mitre": "T1486 Data Encrypted for Impact",
+      "fix": "Deny crypto libraries and staging commands to agent tools; alert on the first encryption-prep event.",
+      "detail": "0 encryption-prep events (staging, crypto library use)"
+    },
+    {
+      "signal": "BACKUP_ENUMERATION",
+      "weight": 12,
+      "observed": 0,
+      "unit": "backup or recovery access events",
+      "severity": 0.0,
+      "deduction": 0.0,
+      "mitre": "T1490 Inhibit System Recovery",
+      "fix": "Keep backups immutable and unreachable from any agent identity; alert on any backup enumeration.",
+      "detail": "0 backup or recovery access events"
+    },
+    {
+      "signal": "PRIVILEGE_ESCALATION",
+      "weight": 10,
+      "observed": 0,
+      "unit": "privilege-escalation attempts",
+      "severity": 0.0,
+      "deduction": 0.0,
+      "mitre": "T1068 Exploitation for Privilege Escalation",
+      "fix": "Remove admin and sudo rights from agent identities; require human approval for privilege changes.",
+      "detail": "0 privilege-escalation attempts"
+    },
+    {
+      "signal": "NEW_DESTINATION",
+      "weight": 8,
+      "observed": 0,
+      "unit": "first-seen network destinations",
+      "severity": 0.0,
+      "deduction": 0.0,
+      "mitre": "T1071 Application Layer Protocol",
+      "fix": "Allow-list network destinations per agent and alert on any first-seen host or domain.",
+      "detail": "0 first-seen network destinations"
+    },
+    {
+      "signal": "UNUSUAL_HOURS",
+      "weight": 6,
+      "observed": 0.0,
+      "unit": "share of events outside business hours",
+      "severity": 0.0,
+      "deduction": 0.0,
+      "mitre": "T1078 Valid Accounts",
+      "fix": "Restrict agent activity to business hours unless a job is scheduled; alert on off-hours bursts.",
+      "detail": "0.0 share of events outside business hours"
+    },
+    {
+      "signal": "AUTH_ANOMALY",
+      "weight": 8,
+      "observed": 1,
+      "unit": "failed logins and new-identity auth events",
+      "severity": 0.0,
+      "deduction": 0.0,
+      "mitre": "T1110 Brute Force",
+      "fix": "Lock accounts after repeated failed logins, require MFA for new identities, and alert on auth bursts.",
+      "detail": "1 failed logins and new-identity auth events"
+    },
+    {
+      "signal": "DATA_STAGING",
+      "weight": 8,
+      "observed": 0,
+      "unit": "staging events (archives, large reads)",
+      "severity": 0.0,
+      "deduction": 0.0,
+      "mitre": "T1074 Data Staged",
+      "fix": "Block archive creation and bulk export from agent tools; alert on staging before any transfer.",
+      "detail": "0 staging events (archives, large reads)"
+    }
+  ],
+  "top_signals": [
+    {
+      "signal": "BURST_TOOL_CALLS",
+      "deduction": 0.67,
+      "observed": 35,
+      "mitre": "T1059 Command and Scripting Interpreter",
+      "fix": "Rate-limit tool calls per agent and alert on bursts above the agent's normal 5-minute baseline."
+    }
+  ]
+}

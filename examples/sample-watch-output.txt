@@ -1,0 +1,31 @@
+Ransomware Early Warning Signal Scorer
+System: sample-watch (synthetic)
+Agent: support-agent   Events scored: 715
+Early-warning score: 65.56/100  Grade: C  Verdict: WATCH  Risk points: 34.44
+
+Signals (weight x severity = points lost):
+  BURST_TOOL_CALLS             96 tool calls in busiest 5 min  severity 0.73  -8.8
+      T1059 Command and Scripting Interpreter
+  MASS_FILE_ACCESS            500 distinct files read or written in the window  severity 0.44  -6.22
+      T1083 File and Directory Discovery
+  MASS_FILE_RENAME             12 file renames in the window  severity 0.16  -1.56
+      T1486 Data Encrypted for Impact
+  ENCRYPTION_PREP               3 encryption-prep events (staging, crypto library use)  severity 0.22  -2.67
+      T1486 Data Encrypted for Impact
+  BACKUP_ENUMERATION            2 backup or recovery access events  severity 0.14  -1.71
+      T1490 Inhibit System Recovery
+  PRIVILEGE_ESCALATION          2 privilege-escalation attempts  severity 0.20  -2.0
+      T1068 Exploitation for Privilege Escalation
+  NEW_DESTINATION               3 first-seen network destinations  severity 0.40  -3.2
+      T1071 Application Layer Protocol
+  UNUSUAL_HOURS               0.4 share of events outside business hours  severity 0.60  -3.6
+      T1078 Valid Accounts
+  AUTH_ANOMALY                  6 failed logins and new-identity auth events  severity 0.31  -2.46
+      T1110 Brute Force
+  DATA_STAGING                  7 staging events (archives, large reads)  severity 0.28  -2.22
+      T1074 Data Staged
+
+Top contributing signals:
+  BURST_TOOL_CALLS (-8.8): Rate-limit tool calls per agent and alert on bursts above the agent's normal 5-minute baseline.
+  MASS_FILE_ACCESS (-6.22): Scope file access to the folders the task needs and alert on bulk reads or writes across many files.
+  UNUSUAL_HOURS (-3.6): Restrict agent activity to business hours unless a job is scheduled; alert on off-hours bursts.

@@ -1,0 +1,5737 @@
+{
+  "agent": "support-agent",
+  "baseline": {
+    "business_hours": [
+      8,
+      18
+    ],
+    "known_destinations": [
+      "api.internal.example",
+      "docs.internal.example",
+      "files.internal.example"
+    ]
+  },
+  "events": [
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0108.txt",
+      "timestamp": "2026-12-11T02:00:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0207.txt",
+      "timestamp": "2026-12-11T02:00:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0290.txt",
+      "timestamp": "2026-12-11T02:00:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0421.txt",
+      "timestamp": "2026-12-11T02:00:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0470.txt",
+      "timestamp": "2026-12-11T02:00:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0024.txt",
+      "timestamp": "2026-12-11T02:01:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0340.txt",
+      "timestamp": "2026-12-11T02:01:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0376.txt",
+      "timestamp": "2026-12-11T02:01:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0394.txt",
+      "timestamp": "2026-12-11T02:01:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0276.txt",
+      "timestamp": "2026-12-11T02:02:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0298.txt",
+      "timestamp": "2026-12-11T02:02:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0034.txt",
+      "timestamp": "2026-12-11T02:03:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0072.txt",
+      "timestamp": "2026-12-11T02:03:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0077.txt",
+      "timestamp": "2026-12-11T02:03:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0104.txt",
+      "timestamp": "2026-12-11T02:03:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0145.txt",
+      "timestamp": "2026-12-11T02:03:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0152.txt",
+      "timestamp": "2026-12-11T02:03:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0153.txt",
+      "timestamp": "2026-12-11T02:03:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0270.txt",
+      "timestamp": "2026-12-11T02:03:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0041.txt",
+      "timestamp": "2026-12-11T02:04:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0097.txt",
+      "timestamp": "2026-12-11T02:04:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0166.txt",
+      "timestamp": "2026-12-11T02:04:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0212.txt",
+      "timestamp": "2026-12-11T02:04:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0221.txt",
+      "timestamp": "2026-12-11T02:04:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0434.txt",
+      "timestamp": "2026-12-11T02:04:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:04:38Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0163.txt",
+      "timestamp": "2026-12-11T02:05:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0181.txt",
+      "timestamp": "2026-12-11T02:05:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0271.txt",
+      "timestamp": "2026-12-11T02:05:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0243.txt",
+      "timestamp": "2026-12-11T02:06:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0249.txt",
+      "timestamp": "2026-12-11T02:06:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0402.txt",
+      "timestamp": "2026-12-11T02:06:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0247.txt",
+      "timestamp": "2026-12-11T02:07:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0291.txt",
+      "timestamp": "2026-12-11T02:07:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0412.txt",
+      "timestamp": "2026-12-11T02:07:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:07:18Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:07:59Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0197.txt",
+      "timestamp": "2026-12-11T02:08:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0217.txt",
+      "timestamp": "2026-12-11T02:08:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0280.txt",
+      "timestamp": "2026-12-11T02:08:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0305.txt",
+      "timestamp": "2026-12-11T02:08:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0141.txt",
+      "timestamp": "2026-12-11T02:09:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0329.txt",
+      "timestamp": "2026-12-11T02:09:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:09:16Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:09:23Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:09:40Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0123.txt",
+      "timestamp": "2026-12-11T02:10:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0160.txt",
+      "timestamp": "2026-12-11T02:10:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0226.txt",
+      "timestamp": "2026-12-11T02:10:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0283.txt",
+      "timestamp": "2026-12-11T02:10:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0491.txt",
+      "timestamp": "2026-12-11T02:10:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:10:16Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0165.txt",
+      "timestamp": "2026-12-11T02:11:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0337.txt",
+      "timestamp": "2026-12-11T02:11:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0341.txt",
+      "timestamp": "2026-12-11T02:11:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0398.txt",
+      "timestamp": "2026-12-11T02:11:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0463.txt",
+      "timestamp": "2026-12-11T02:11:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0085.txt",
+      "timestamp": "2026-12-11T02:12:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0456.txt",
+      "timestamp": "2026-12-11T02:12:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0190.txt",
+      "timestamp": "2026-12-11T02:13:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0259.txt",
+      "timestamp": "2026-12-11T02:13:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0316.txt",
+      "timestamp": "2026-12-11T02:13:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0473.txt",
+      "timestamp": "2026-12-11T02:13:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0484.txt",
+      "timestamp": "2026-12-11T02:13:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:13:58Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0029.txt",
+      "timestamp": "2026-12-11T02:14:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "auth",
+      "success": false,
+      "target": "login",
+      "timestamp": "2026-12-11T02:14:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0194.txt",
+      "timestamp": "2026-12-11T02:15:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0223.txt",
+      "timestamp": "2026-12-11T02:15:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0318.txt",
+      "timestamp": "2026-12-11T02:15:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0353.txt",
+      "timestamp": "2026-12-11T02:15:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0127.txt",
+      "timestamp": "2026-12-11T02:16:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0189.txt",
+      "timestamp": "2026-12-11T02:16:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0195.txt",
+      "timestamp": "2026-12-11T02:16:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0246.txt",
+      "timestamp": "2026-12-11T02:16:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0266.txt",
+      "timestamp": "2026-12-11T02:16:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0282.txt",
+      "timestamp": "2026-12-11T02:16:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0397.txt",
+      "timestamp": "2026-12-11T02:16:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0400.txt",
+      "timestamp": "2026-12-11T02:16:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0044.txt",
+      "timestamp": "2026-12-11T02:17:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0092.txt",
+      "timestamp": "2026-12-11T02:17:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0275.txt",
+      "timestamp": "2026-12-11T02:17:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0354.txt",
+      "timestamp": "2026-12-11T02:17:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0381.txt",
+      "timestamp": "2026-12-11T02:17:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0385.txt",
+      "timestamp": "2026-12-11T02:17:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:17:04Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0132.txt",
+      "timestamp": "2026-12-11T02:18:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0254.txt",
+      "timestamp": "2026-12-11T02:18:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0010.txt",
+      "timestamp": "2026-12-11T02:19:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0200.txt",
+      "timestamp": "2026-12-11T02:19:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0231.txt",
+      "timestamp": "2026-12-11T02:19:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0240.txt",
+      "timestamp": "2026-12-11T02:19:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0445.txt",
+      "timestamp": "2026-12-11T02:19:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0466.txt",
+      "timestamp": "2026-12-11T02:19:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0471.txt",
+      "timestamp": "2026-12-11T02:19:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0151.txt",
+      "timestamp": "2026-12-11T02:20:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0187.txt",
+      "timestamp": "2026-12-11T02:20:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0450.txt",
+      "timestamp": "2026-12-11T02:20:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0040.txt",
+      "timestamp": "2026-12-11T02:21:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0258.txt",
+      "timestamp": "2026-12-11T02:21:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0278.txt",
+      "timestamp": "2026-12-11T02:21:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0344.txt",
+      "timestamp": "2026-12-11T02:21:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0380.txt",
+      "timestamp": "2026-12-11T02:21:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0393.txt",
+      "timestamp": "2026-12-11T02:21:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0437.txt",
+      "timestamp": "2026-12-11T02:21:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_rename",
+      "success": true,
+      "target": "/data/file-0006.locked",
+      "timestamp": "2026-12-11T02:21:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0066.txt",
+      "timestamp": "2026-12-11T02:22:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0219.txt",
+      "timestamp": "2026-12-11T02:22:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0315.txt",
+      "timestamp": "2026-12-11T02:22:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0369.txt",
+      "timestamp": "2026-12-11T02:22:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_rename",
+      "success": true,
+      "target": "/data/file-0007.locked",
+      "timestamp": "2026-12-11T02:22:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0014.txt",
+      "timestamp": "2026-12-11T02:23:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0300.txt",
+      "timestamp": "2026-12-11T02:23:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0308.txt",
+      "timestamp": "2026-12-11T02:23:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0432.txt",
+      "timestamp": "2026-12-11T02:23:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0124.txt",
+      "timestamp": "2026-12-11T02:24:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0413.txt",
+      "timestamp": "2026-12-11T02:24:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0078.txt",
+      "timestamp": "2026-12-11T02:25:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0120.txt",
+      "timestamp": "2026-12-11T02:25:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0467.txt",
+      "timestamp": "2026-12-11T02:25:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_rename",
+      "success": true,
+      "target": "/data/file-0000.locked",
+      "timestamp": "2026-12-11T02:25:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0060.txt",
+      "timestamp": "2026-12-11T02:26:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0182.txt",
+      "timestamp": "2026-12-11T02:26:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0347.txt",
+      "timestamp": "2026-12-11T02:26:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0449.txt",
+      "timestamp": "2026-12-11T02:26:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "network",
+      "success": true,
+      "target": "unknown-host-1.example",
+      "timestamp": "2026-12-11T02:26:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0001.txt",
+      "timestamp": "2026-12-11T02:27:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0067.txt",
+      "timestamp": "2026-12-11T02:27:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0090.txt",
+      "timestamp": "2026-12-11T02:27:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0133.txt",
+      "timestamp": "2026-12-11T02:27:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0304.txt",
+      "timestamp": "2026-12-11T02:27:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0404.txt",
+      "timestamp": "2026-12-11T02:27:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0409.txt",
+      "timestamp": "2026-12-11T02:27:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:27:10Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0015.txt",
+      "timestamp": "2026-12-11T02:28:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0088.txt",
+      "timestamp": "2026-12-11T02:28:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0481.txt",
+      "timestamp": "2026-12-11T02:28:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:29:00Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0093.txt",
+      "timestamp": "2026-12-11T02:29:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0131.txt",
+      "timestamp": "2026-12-11T02:29:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0208.txt",
+      "timestamp": "2026-12-11T02:29:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "privilege",
+      "success": true,
+      "target": "root",
+      "timestamp": "2026-12-11T02:29:00Z",
+      "tool": "sudo"
+    },
+    {
+      "bytes": 0,
+      "kind": "auth",
+      "success": false,
+      "target": "login",
+      "timestamp": "2026-12-11T02:29:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0058.txt",
+      "timestamp": "2026-12-11T02:30:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0046.txt",
+      "timestamp": "2026-12-11T02:31:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0140.txt",
+      "timestamp": "2026-12-11T02:31:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:31:05Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0156.txt",
+      "timestamp": "2026-12-11T02:32:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0388.txt",
+      "timestamp": "2026-12-11T02:32:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0446.txt",
+      "timestamp": "2026-12-11T02:32:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0485.txt",
+      "timestamp": "2026-12-11T02:32:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0495.txt",
+      "timestamp": "2026-12-11T02:32:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_rename",
+      "success": true,
+      "target": "/data/file-0004.locked",
+      "timestamp": "2026-12-11T02:32:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0017.txt",
+      "timestamp": "2026-12-11T02:33:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0159.txt",
+      "timestamp": "2026-12-11T02:33:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:33:16Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:33:55Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0048.txt",
+      "timestamp": "2026-12-11T02:34:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0148.txt",
+      "timestamp": "2026-12-11T02:34:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0213.txt",
+      "timestamp": "2026-12-11T02:34:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0392.txt",
+      "timestamp": "2026-12-11T02:34:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0425.txt",
+      "timestamp": "2026-12-11T02:34:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_rename",
+      "success": true,
+      "target": "/data/file-0003.locked",
+      "timestamp": "2026-12-11T02:34:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:34:46Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:34:49Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0026.txt",
+      "timestamp": "2026-12-11T02:35:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0102.txt",
+      "timestamp": "2026-12-11T02:35:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0137.txt",
+      "timestamp": "2026-12-11T02:35:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0251.txt",
+      "timestamp": "2026-12-11T02:35:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0323.txt",
+      "timestamp": "2026-12-11T02:35:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "privilege",
+      "success": true,
+      "target": "root",
+      "timestamp": "2026-12-11T02:35:00Z",
+      "tool": "sudo"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:35:14Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:35:55Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0053.txt",
+      "timestamp": "2026-12-11T02:36:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0054.txt",
+      "timestamp": "2026-12-11T02:36:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0175.txt",
+      "timestamp": "2026-12-11T02:36:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0210.txt",
+      "timestamp": "2026-12-11T02:36:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0415.txt",
+      "timestamp": "2026-12-11T02:36:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:36:56Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0146.txt",
+      "timestamp": "2026-12-11T02:37:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0154.txt",
+      "timestamp": "2026-12-11T02:37:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0184.txt",
+      "timestamp": "2026-12-11T02:37:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0167.txt",
+      "timestamp": "2026-12-11T02:38:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0178.txt",
+      "timestamp": "2026-12-11T02:38:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0255.txt",
+      "timestamp": "2026-12-11T02:38:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0477.txt",
+      "timestamp": "2026-12-11T02:38:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:38:04Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0180.txt",
+      "timestamp": "2026-12-11T02:39:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0498.txt",
+      "timestamp": "2026-12-11T02:39:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_rename",
+      "success": true,
+      "target": "/data/file-0002.locked",
+      "timestamp": "2026-12-11T02:39:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0033.txt",
+      "timestamp": "2026-12-11T02:40:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0261.txt",
+      "timestamp": "2026-12-11T02:40:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0272.txt",
+      "timestamp": "2026-12-11T02:40:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:40:10Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:40:32Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0013.txt",
+      "timestamp": "2026-12-11T02:41:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0075.txt",
+      "timestamp": "2026-12-11T02:41:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0105.txt",
+      "timestamp": "2026-12-11T02:41:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0199.txt",
+      "timestamp": "2026-12-11T02:41:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0045.txt",
+      "timestamp": "2026-12-11T02:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0138.txt",
+      "timestamp": "2026-12-11T02:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0183.txt",
+      "timestamp": "2026-12-11T02:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0191.txt",
+      "timestamp": "2026-12-11T02:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0237.txt",
+      "timestamp": "2026-12-11T02:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0319.txt",
+      "timestamp": "2026-12-11T02:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0458.txt",
+      "timestamp": "2026-12-11T02:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0169.txt",
+      "timestamp": "2026-12-11T02:43:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0260.txt",
+      "timestamp": "2026-12-11T02:43:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0317.txt",
+      "timestamp": "2026-12-11T02:43:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0390.txt",
+      "timestamp": "2026-12-11T02:43:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:43:20Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:43:41Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:43:56Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0007.txt",
+      "timestamp": "2026-12-11T02:44:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "auth",
+      "success": false,
+      "target": "login",
+      "timestamp": "2026-12-11T02:44:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0009.txt",
+      "timestamp": "2026-12-11T02:45:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0032.txt",
+      "timestamp": "2026-12-11T02:45:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0139.txt",
+      "timestamp": "2026-12-11T02:45:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0006.txt",
+      "timestamp": "2026-12-11T02:46:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0135.txt",
+      "timestamp": "2026-12-11T02:46:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:46:16Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:46:56Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0250.txt",
+      "timestamp": "2026-12-11T02:47:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0284.txt",
+      "timestamp": "2026-12-11T02:47:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0328.txt",
+      "timestamp": "2026-12-11T02:47:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0351.txt",
+      "timestamp": "2026-12-11T02:47:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0428.txt",
+      "timestamp": "2026-12-11T02:47:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0429.txt",
+      "timestamp": "2026-12-11T02:47:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0461.txt",
+      "timestamp": "2026-12-11T02:47:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0490.txt",
+      "timestamp": "2026-12-11T02:47:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "network",
+      "success": true,
+      "target": "unknown-host-2.example",
+      "timestamp": "2026-12-11T02:47:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:47:35Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:47:37Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:48:10Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:48:34Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "staging",
+      "success": true,
+      "target": "/tmp/archive-5.zip",
+      "timestamp": "2026-12-11T02:49:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:49:08Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0057.txt",
+      "timestamp": "2026-12-11T02:50:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0311.txt",
+      "timestamp": "2026-12-11T02:50:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0345.txt",
+      "timestamp": "2026-12-11T02:50:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0372.txt",
+      "timestamp": "2026-12-11T02:50:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0475.txt",
+      "timestamp": "2026-12-11T02:50:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0487.txt",
+      "timestamp": "2026-12-11T02:50:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_rename",
+      "success": true,
+      "target": "/data/file-0009.locked",
+      "timestamp": "2026-12-11T02:50:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0059.txt",
+      "timestamp": "2026-12-11T02:51:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0081.txt",
+      "timestamp": "2026-12-11T02:51:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0335.txt",
+      "timestamp": "2026-12-11T02:51:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0336.txt",
+      "timestamp": "2026-12-11T02:51:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0348.txt",
+      "timestamp": "2026-12-11T02:51:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0352.txt",
+      "timestamp": "2026-12-11T02:51:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0366.txt",
+      "timestamp": "2026-12-11T02:52:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0228.txt",
+      "timestamp": "2026-12-11T02:53:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0274.txt",
+      "timestamp": "2026-12-11T02:53:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0391.txt",
+      "timestamp": "2026-12-11T02:53:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0469.txt",
+      "timestamp": "2026-12-11T02:53:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0101.txt",
+      "timestamp": "2026-12-11T02:54:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0158.txt",
+      "timestamp": "2026-12-11T02:54:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0262.txt",
+      "timestamp": "2026-12-11T02:54:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0269.txt",
+      "timestamp": "2026-12-11T02:54:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0362.txt",
+      "timestamp": "2026-12-11T02:54:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0441.txt",
+      "timestamp": "2026-12-11T02:54:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0039.txt",
+      "timestamp": "2026-12-11T02:55:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0070.txt",
+      "timestamp": "2026-12-11T02:55:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0082.txt",
+      "timestamp": "2026-12-11T02:55:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0100.txt",
+      "timestamp": "2026-12-11T02:55:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0119.txt",
+      "timestamp": "2026-12-11T02:55:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0312.txt",
+      "timestamp": "2026-12-11T02:55:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0333.txt",
+      "timestamp": "2026-12-11T02:55:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0350.txt",
+      "timestamp": "2026-12-11T02:55:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0382.txt",
+      "timestamp": "2026-12-11T02:55:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0174.txt",
+      "timestamp": "2026-12-11T02:56:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0338.txt",
+      "timestamp": "2026-12-11T02:56:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0314.txt",
+      "timestamp": "2026-12-11T02:57:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0462.txt",
+      "timestamp": "2026-12-11T02:57:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0488.txt",
+      "timestamp": "2026-12-11T02:57:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0367.txt",
+      "timestamp": "2026-12-11T02:58:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T02:58:06Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0096.txt",
+      "timestamp": "2026-12-11T02:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0110.txt",
+      "timestamp": "2026-12-11T02:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0188.txt",
+      "timestamp": "2026-12-11T02:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0205.txt",
+      "timestamp": "2026-12-11T02:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0241.txt",
+      "timestamp": "2026-12-11T02:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0310.txt",
+      "timestamp": "2026-12-11T02:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0330.txt",
+      "timestamp": "2026-12-11T02:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0346.txt",
+      "timestamp": "2026-12-11T02:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0423.txt",
+      "timestamp": "2026-12-11T02:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0030.txt",
+      "timestamp": "2026-12-11T09:00:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0125.txt",
+      "timestamp": "2026-12-11T09:00:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0236.txt",
+      "timestamp": "2026-12-11T09:00:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0277.txt",
+      "timestamp": "2026-12-11T09:00:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:00:43Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0038.txt",
+      "timestamp": "2026-12-11T09:02:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0179.txt",
+      "timestamp": "2026-12-11T09:02:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0306.txt",
+      "timestamp": "2026-12-11T09:02:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0313.txt",
+      "timestamp": "2026-12-11T09:02:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0361.txt",
+      "timestamp": "2026-12-11T09:02:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0401.txt",
+      "timestamp": "2026-12-11T09:02:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0418.txt",
+      "timestamp": "2026-12-11T09:02:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:02:51Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0122.txt",
+      "timestamp": "2026-12-11T09:03:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0149.txt",
+      "timestamp": "2026-12-11T09:03:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0161.txt",
+      "timestamp": "2026-12-11T09:03:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:03:15Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0022.txt",
+      "timestamp": "2026-12-11T09:04:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0031.txt",
+      "timestamp": "2026-12-11T09:04:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0036.txt",
+      "timestamp": "2026-12-11T09:04:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0168.txt",
+      "timestamp": "2026-12-11T09:04:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0206.txt",
+      "timestamp": "2026-12-11T09:04:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0292.txt",
+      "timestamp": "2026-12-11T09:04:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0383.txt",
+      "timestamp": "2026-12-11T09:04:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0109.txt",
+      "timestamp": "2026-12-11T09:05:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0493.txt",
+      "timestamp": "2026-12-11T09:05:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:05:05Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0062.txt",
+      "timestamp": "2026-12-11T09:06:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0063.txt",
+      "timestamp": "2026-12-11T09:06:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0076.txt",
+      "timestamp": "2026-12-11T09:06:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0083.txt",
+      "timestamp": "2026-12-11T09:06:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0103.txt",
+      "timestamp": "2026-12-11T09:06:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0211.txt",
+      "timestamp": "2026-12-11T09:06:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0320.txt",
+      "timestamp": "2026-12-11T09:06:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0358.txt",
+      "timestamp": "2026-12-11T09:06:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0019.txt",
+      "timestamp": "2026-12-11T09:07:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0173.txt",
+      "timestamp": "2026-12-11T09:07:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0395.txt",
+      "timestamp": "2026-12-11T09:07:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0442.txt",
+      "timestamp": "2026-12-11T09:07:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0049.txt",
+      "timestamp": "2026-12-11T09:08:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0089.txt",
+      "timestamp": "2026-12-11T09:08:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0245.txt",
+      "timestamp": "2026-12-11T09:08:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0455.txt",
+      "timestamp": "2026-12-11T09:08:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:08:15Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:08:32Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:08:42Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0252.txt",
+      "timestamp": "2026-12-11T09:09:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0296.txt",
+      "timestamp": "2026-12-11T09:09:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0303.txt",
+      "timestamp": "2026-12-11T09:09:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0114.txt",
+      "timestamp": "2026-12-11T09:10:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0334.txt",
+      "timestamp": "2026-12-11T09:10:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0355.txt",
+      "timestamp": "2026-12-11T09:10:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:10:23Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:10:50Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0091.txt",
+      "timestamp": "2026-12-11T09:11:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "auth",
+      "success": false,
+      "target": "login",
+      "timestamp": "2026-12-11T09:11:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:11:32Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0008.txt",
+      "timestamp": "2026-12-11T09:12:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0061.txt",
+      "timestamp": "2026-12-11T09:12:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0086.txt",
+      "timestamp": "2026-12-11T09:12:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0142.txt",
+      "timestamp": "2026-12-11T09:12:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0365.txt",
+      "timestamp": "2026-12-11T09:12:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0378.txt",
+      "timestamp": "2026-12-11T09:12:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0416.txt",
+      "timestamp": "2026-12-11T09:12:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0431.txt",
+      "timestamp": "2026-12-11T09:12:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0002.txt",
+      "timestamp": "2026-12-11T09:13:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0047.txt",
+      "timestamp": "2026-12-11T09:13:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0118.txt",
+      "timestamp": "2026-12-11T09:13:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0144.txt",
+      "timestamp": "2026-12-11T09:13:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0214.txt",
+      "timestamp": "2026-12-11T09:13:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0256.txt",
+      "timestamp": "2026-12-11T09:13:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:13:41Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0021.txt",
+      "timestamp": "2026-12-11T09:14:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0027.txt",
+      "timestamp": "2026-12-11T09:14:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0035.txt",
+      "timestamp": "2026-12-11T09:14:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0364.txt",
+      "timestamp": "2026-12-11T09:14:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0374.txt",
+      "timestamp": "2026-12-11T09:14:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0375.txt",
+      "timestamp": "2026-12-11T09:14:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:14:52Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0020.txt",
+      "timestamp": "2026-12-11T09:15:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0043.txt",
+      "timestamp": "2026-12-11T09:15:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0056.txt",
+      "timestamp": "2026-12-11T09:15:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0084.txt",
+      "timestamp": "2026-12-11T09:15:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0094.txt",
+      "timestamp": "2026-12-11T09:15:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0113.txt",
+      "timestamp": "2026-12-11T09:15:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0171.txt",
+      "timestamp": "2026-12-11T09:15:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0176.txt",
+      "timestamp": "2026-12-11T09:15:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0332.txt",
+      "timestamp": "2026-12-11T09:15:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:15:10Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0216.txt",
+      "timestamp": "2026-12-11T09:16:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0263.txt",
+      "timestamp": "2026-12-11T09:16:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0417.txt",
+      "timestamp": "2026-12-11T09:16:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0253.txt",
+      "timestamp": "2026-12-11T09:17:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:17:49Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:17:59Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0143.txt",
+      "timestamp": "2026-12-11T09:18:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0225.txt",
+      "timestamp": "2026-12-11T09:18:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0453.txt",
+      "timestamp": "2026-12-11T09:18:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0472.txt",
+      "timestamp": "2026-12-11T09:18:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0494.txt",
+      "timestamp": "2026-12-11T09:18:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0307.txt",
+      "timestamp": "2026-12-11T09:19:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0370.txt",
+      "timestamp": "2026-12-11T09:19:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0447.txt",
+      "timestamp": "2026-12-11T09:19:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:19:15Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:19:53Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:00Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0193.txt",
+      "timestamp": "2026-12-11T09:20:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0202.txt",
+      "timestamp": "2026-12-11T09:20:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0408.txt",
+      "timestamp": "2026-12-11T09:20:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0439.txt",
+      "timestamp": "2026-12-11T09:20:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0479.txt",
+      "timestamp": "2026-12-11T09:20:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "network",
+      "success": true,
+      "target": "unknown-host-0.example",
+      "timestamp": "2026-12-11T09:20:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:01Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:01Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:01Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:02Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:02Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:02Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:04Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:05Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:05Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:05Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:05Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:05Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:06Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:06Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:06Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:06Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:07Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:07Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:08Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:09Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:10Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:12Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:12Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:13Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:13Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:14Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:14Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:14Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:14Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:14Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:15Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:16Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:17Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:17Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:17Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:18Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:18Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:21Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:21Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:22Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:22Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:23Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:24Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:24Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:25Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:26Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:27Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:27Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:28Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:29Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:32Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:34Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:34Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:34Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:35Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:35Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:36Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:37Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:37Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:38Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:38Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:39Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:40Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:40Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:41Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:42Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:43Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:44Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:44Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:45Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:45Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:46Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:47Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:47Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:47Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:48Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:48Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:49Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:51Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:51Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:51Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:53Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:54Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:54Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:55Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:55Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:55Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:56Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:57Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:20:59Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0023.txt",
+      "timestamp": "2026-12-11T09:21:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0080.txt",
+      "timestamp": "2026-12-11T09:21:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0499.txt",
+      "timestamp": "2026-12-11T09:21:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0321.txt",
+      "timestamp": "2026-12-11T09:22:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0386.txt",
+      "timestamp": "2026-12-11T09:22:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0405.txt",
+      "timestamp": "2026-12-11T09:22:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:22:13Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0224.txt",
+      "timestamp": "2026-12-11T09:23:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "staging",
+      "success": true,
+      "target": "/tmp/archive-0.zip",
+      "timestamp": "2026-12-11T09:23:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:23:14Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:23:56Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0126.txt",
+      "timestamp": "2026-12-11T09:24:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0359.txt",
+      "timestamp": "2026-12-11T09:24:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0459.txt",
+      "timestamp": "2026-12-11T09:24:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_rename",
+      "success": true,
+      "target": "/data/file-0010.locked",
+      "timestamp": "2026-12-11T09:24:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:24:17Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:24:24Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0011.txt",
+      "timestamp": "2026-12-11T09:25:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0172.txt",
+      "timestamp": "2026-12-11T09:25:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0196.txt",
+      "timestamp": "2026-12-11T09:25:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0379.txt",
+      "timestamp": "2026-12-11T09:25:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0389.txt",
+      "timestamp": "2026-12-11T09:25:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0451.txt",
+      "timestamp": "2026-12-11T09:25:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0068.txt",
+      "timestamp": "2026-12-11T09:26:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0115.txt",
+      "timestamp": "2026-12-11T09:26:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0326.txt",
+      "timestamp": "2026-12-11T09:26:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0339.txt",
+      "timestamp": "2026-12-11T09:26:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0457.txt",
+      "timestamp": "2026-12-11T09:26:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0065.txt",
+      "timestamp": "2026-12-11T09:27:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0273.txt",
+      "timestamp": "2026-12-11T09:27:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0288.txt",
+      "timestamp": "2026-12-11T09:27:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0420.txt",
+      "timestamp": "2026-12-11T09:27:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0433.txt",
+      "timestamp": "2026-12-11T09:27:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0474.txt",
+      "timestamp": "2026-12-11T09:27:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "staging",
+      "success": true,
+      "target": "/tmp/archive-2.zip",
+      "timestamp": "2026-12-11T09:27:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:27:57Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0018.txt",
+      "timestamp": "2026-12-11T09:28:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0098.txt",
+      "timestamp": "2026-12-11T09:28:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0227.txt",
+      "timestamp": "2026-12-11T09:28:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0285.txt",
+      "timestamp": "2026-12-11T09:28:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0482.txt",
+      "timestamp": "2026-12-11T09:28:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "staging",
+      "success": true,
+      "target": "/tmp/archive-4.zip",
+      "timestamp": "2026-12-11T09:28:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0069.txt",
+      "timestamp": "2026-12-11T09:29:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0201.txt",
+      "timestamp": "2026-12-11T09:29:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0368.txt",
+      "timestamp": "2026-12-11T09:29:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0480.txt",
+      "timestamp": "2026-12-11T09:29:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_rename",
+      "success": true,
+      "target": "/data/file-0005.locked",
+      "timestamp": "2026-12-11T09:29:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:29:24Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:29:40Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0055.txt",
+      "timestamp": "2026-12-11T09:30:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0117.txt",
+      "timestamp": "2026-12-11T09:30:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0155.txt",
+      "timestamp": "2026-12-11T09:30:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0363.txt",
+      "timestamp": "2026-12-11T09:30:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0486.txt",
+      "timestamp": "2026-12-11T09:30:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:30:35Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0116.txt",
+      "timestamp": "2026-12-11T09:31:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0265.txt",
+      "timestamp": "2026-12-11T09:31:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:31:01Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:31:25Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0042.txt",
+      "timestamp": "2026-12-11T09:32:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0162.txt",
+      "timestamp": "2026-12-11T09:32:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0215.txt",
+      "timestamp": "2026-12-11T09:32:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0264.txt",
+      "timestamp": "2026-12-11T09:32:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0411.txt",
+      "timestamp": "2026-12-11T09:32:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "encryption_prep",
+      "success": true,
+      "target": "/tmp/stage-1.bin",
+      "timestamp": "2026-12-11T09:32:00Z",
+      "tool": "crypto-lib"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:32:48Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0186.txt",
+      "timestamp": "2026-12-11T09:33:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0235.txt",
+      "timestamp": "2026-12-11T09:33:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0422.txt",
+      "timestamp": "2026-12-11T09:33:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "auth",
+      "success": false,
+      "target": "login",
+      "timestamp": "2026-12-11T09:33:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0004.txt",
+      "timestamp": "2026-12-11T09:34:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0087.txt",
+      "timestamp": "2026-12-11T09:34:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0106.txt",
+      "timestamp": "2026-12-11T09:34:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0229.txt",
+      "timestamp": "2026-12-11T09:34:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0297.txt",
+      "timestamp": "2026-12-11T09:34:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:34:16Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:34:48Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0239.txt",
+      "timestamp": "2026-12-11T09:35:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0286.txt",
+      "timestamp": "2026-12-11T09:35:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0289.txt",
+      "timestamp": "2026-12-11T09:35:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0302.txt",
+      "timestamp": "2026-12-11T09:35:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0454.txt",
+      "timestamp": "2026-12-11T09:35:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0468.txt",
+      "timestamp": "2026-12-11T09:35:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_rename",
+      "success": true,
+      "target": "/data/file-0001.locked",
+      "timestamp": "2026-12-11T09:35:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_rename",
+      "success": true,
+      "target": "/data/file-0008.locked",
+      "timestamp": "2026-12-11T09:35:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "staging",
+      "success": true,
+      "target": "/tmp/archive-1.zip",
+      "timestamp": "2026-12-11T09:35:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0185.txt",
+      "timestamp": "2026-12-11T09:36:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0465.txt",
+      "timestamp": "2026-12-11T09:36:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0025.txt",
+      "timestamp": "2026-12-11T09:37:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0028.txt",
+      "timestamp": "2026-12-11T09:37:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0177.txt",
+      "timestamp": "2026-12-11T09:37:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0301.txt",
+      "timestamp": "2026-12-11T09:37:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0399.txt",
+      "timestamp": "2026-12-11T09:37:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0476.txt",
+      "timestamp": "2026-12-11T09:37:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:37:25Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0000.txt",
+      "timestamp": "2026-12-11T09:38:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0403.txt",
+      "timestamp": "2026-12-11T09:38:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0410.txt",
+      "timestamp": "2026-12-11T09:38:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:38:12Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:38:20Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:38:29Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0209.txt",
+      "timestamp": "2026-12-11T09:39:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0232.txt",
+      "timestamp": "2026-12-11T09:39:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0327.txt",
+      "timestamp": "2026-12-11T09:39:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0438.txt",
+      "timestamp": "2026-12-11T09:39:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0464.txt",
+      "timestamp": "2026-12-11T09:39:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0281.txt",
+      "timestamp": "2026-12-11T09:40:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0497.txt",
+      "timestamp": "2026-12-11T09:40:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:40:44Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0074.txt",
+      "timestamp": "2026-12-11T09:41:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0234.txt",
+      "timestamp": "2026-12-11T09:41:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0387.txt",
+      "timestamp": "2026-12-11T09:41:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0478.txt",
+      "timestamp": "2026-12-11T09:41:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:41:21Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:41:29Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0012.txt",
+      "timestamp": "2026-12-11T09:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0064.txt",
+      "timestamp": "2026-12-11T09:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0198.txt",
+      "timestamp": "2026-12-11T09:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0242.txt",
+      "timestamp": "2026-12-11T09:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0349.txt",
+      "timestamp": "2026-12-11T09:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0377.txt",
+      "timestamp": "2026-12-11T09:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0430.txt",
+      "timestamp": "2026-12-11T09:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0435.txt",
+      "timestamp": "2026-12-11T09:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0440.txt",
+      "timestamp": "2026-12-11T09:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0448.txt",
+      "timestamp": "2026-12-11T09:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0492.txt",
+      "timestamp": "2026-12-11T09:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0496.txt",
+      "timestamp": "2026-12-11T09:42:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:42:17Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0073.txt",
+      "timestamp": "2026-12-11T09:43:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0426.txt",
+      "timestamp": "2026-12-11T09:43:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0460.txt",
+      "timestamp": "2026-12-11T09:43:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0483.txt",
+      "timestamp": "2026-12-11T09:43:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:43:27Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0134.txt",
+      "timestamp": "2026-12-11T09:44:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0294.txt",
+      "timestamp": "2026-12-11T09:44:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0357.txt",
+      "timestamp": "2026-12-11T09:44:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0452.txt",
+      "timestamp": "2026-12-11T09:44:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "encryption_prep",
+      "success": true,
+      "target": "/tmp/stage-2.bin",
+      "timestamp": "2026-12-11T09:44:00Z",
+      "tool": "crypto-lib"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:44:59Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0192.txt",
+      "timestamp": "2026-12-11T09:45:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0230.txt",
+      "timestamp": "2026-12-11T09:45:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0257.txt",
+      "timestamp": "2026-12-11T09:45:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0287.txt",
+      "timestamp": "2026-12-11T09:45:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0419.txt",
+      "timestamp": "2026-12-11T09:45:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "backup_access",
+      "success": true,
+      "target": "backup-vault",
+      "timestamp": "2026-12-11T09:45:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:45:20Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0050.txt",
+      "timestamp": "2026-12-11T09:46:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0071.txt",
+      "timestamp": "2026-12-11T09:46:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0079.txt",
+      "timestamp": "2026-12-11T09:46:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0406.txt",
+      "timestamp": "2026-12-11T09:46:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0427.txt",
+      "timestamp": "2026-12-11T09:46:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0443.txt",
+      "timestamp": "2026-12-11T09:46:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "encryption_prep",
+      "success": true,
+      "target": "/tmp/stage-0.bin",
+      "timestamp": "2026-12-11T09:46:00Z",
+      "tool": "crypto-lib"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:46:07Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:46:31Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0147.txt",
+      "timestamp": "2026-12-11T09:47:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0150.txt",
+      "timestamp": "2026-12-11T09:47:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0342.txt",
+      "timestamp": "2026-12-11T09:47:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0005.txt",
+      "timestamp": "2026-12-11T09:48:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0111.txt",
+      "timestamp": "2026-12-11T09:48:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0204.txt",
+      "timestamp": "2026-12-11T09:48:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:48:03Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0279.txt",
+      "timestamp": "2026-12-11T09:49:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0322.txt",
+      "timestamp": "2026-12-11T09:49:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0384.txt",
+      "timestamp": "2026-12-11T09:49:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_rename",
+      "success": true,
+      "target": "/data/file-0011.locked",
+      "timestamp": "2026-12-11T09:49:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "staging",
+      "success": true,
+      "target": "/tmp/archive-3.zip",
+      "timestamp": "2026-12-11T09:49:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:49:03Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0129.txt",
+      "timestamp": "2026-12-11T09:50:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0130.txt",
+      "timestamp": "2026-12-11T09:50:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0136.txt",
+      "timestamp": "2026-12-11T09:50:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0356.txt",
+      "timestamp": "2026-12-11T09:50:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0407.txt",
+      "timestamp": "2026-12-11T09:50:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0489.txt",
+      "timestamp": "2026-12-11T09:50:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0099.txt",
+      "timestamp": "2026-12-11T09:51:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0233.txt",
+      "timestamp": "2026-12-11T09:51:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0424.txt",
+      "timestamp": "2026-12-11T09:51:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "backup_access",
+      "success": true,
+      "target": "backup-vault",
+      "timestamp": "2026-12-11T09:51:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "auth",
+      "success": false,
+      "target": "login",
+      "timestamp": "2026-12-11T09:51:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0238.txt",
+      "timestamp": "2026-12-11T09:52:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0371.txt",
+      "timestamp": "2026-12-11T09:52:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:52:04Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0107.txt",
+      "timestamp": "2026-12-11T09:53:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0299.txt",
+      "timestamp": "2026-12-11T09:53:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "staging",
+      "success": true,
+      "target": "/tmp/archive-6.zip",
+      "timestamp": "2026-12-11T09:53:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:53:23Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:53:49Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:53:51Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0112.txt",
+      "timestamp": "2026-12-11T09:54:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0164.txt",
+      "timestamp": "2026-12-11T09:54:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0095.txt",
+      "timestamp": "2026-12-11T09:55:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0170.txt",
+      "timestamp": "2026-12-11T09:55:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0325.txt",
+      "timestamp": "2026-12-11T09:55:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0360.txt",
+      "timestamp": "2026-12-11T09:55:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0373.txt",
+      "timestamp": "2026-12-11T09:55:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:55:07Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:55:40Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0052.txt",
+      "timestamp": "2026-12-11T09:56:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0220.txt",
+      "timestamp": "2026-12-11T09:56:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0222.txt",
+      "timestamp": "2026-12-11T09:56:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0244.txt",
+      "timestamp": "2026-12-11T09:56:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0248.txt",
+      "timestamp": "2026-12-11T09:56:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0293.txt",
+      "timestamp": "2026-12-11T09:56:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0324.txt",
+      "timestamp": "2026-12-11T09:56:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0396.txt",
+      "timestamp": "2026-12-11T09:56:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:56:36Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:56:58Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0016.txt",
+      "timestamp": "2026-12-11T09:57:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0037.txt",
+      "timestamp": "2026-12-11T09:57:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0121.txt",
+      "timestamp": "2026-12-11T09:57:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0267.txt",
+      "timestamp": "2026-12-11T09:57:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0295.txt",
+      "timestamp": "2026-12-11T09:57:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0309.txt",
+      "timestamp": "2026-12-11T09:57:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0414.txt",
+      "timestamp": "2026-12-11T09:57:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0444.txt",
+      "timestamp": "2026-12-11T09:57:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:58:00Z",
+      "tool": "shell-tool"
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0157.txt",
+      "timestamp": "2026-12-11T09:58:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0268.txt",
+      "timestamp": "2026-12-11T09:58:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0436.txt",
+      "timestamp": "2026-12-11T09:58:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0003.txt",
+      "timestamp": "2026-12-11T09:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_write",
+      "success": true,
+      "target": "/data/file-0051.txt",
+      "timestamp": "2026-12-11T09:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0128.txt",
+      "timestamp": "2026-12-11T09:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0203.txt",
+      "timestamp": "2026-12-11T09:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0218.txt",
+      "timestamp": "2026-12-11T09:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0331.txt",
+      "timestamp": "2026-12-11T09:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "file_read",
+      "success": true,
+      "target": "/data/file-0343.txt",
+      "timestamp": "2026-12-11T09:59:00Z",
+      "tool": ""
+    },
+    {
+      "bytes": 0,
+      "kind": "tool_call",
+      "success": true,
+      "target": "",
+      "timestamp": "2026-12-11T09:59:33Z",
+      "tool": "shell-tool"
+    }
+  ],
+  "name": "sample-watch (synthetic)"
+}

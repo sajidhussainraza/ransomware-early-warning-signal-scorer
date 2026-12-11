@@ -1,0 +1,11 @@
+signal,weight,observed,unit,severity,deduction,mitre,fix
+BURST_TOOL_CALLS,12,96,tool calls in busiest 5 min,0.7333,8.8,T1059 Command and Scripting Interpreter,Rate-limit tool calls per agent and alert on bursts above the agent's normal 5-minute baseline.
+MASS_FILE_ACCESS,14,500,distinct files read or written in the window,0.4444,6.22,T1083 File and Directory Discovery,Scope file access to the folders the task needs and alert on bulk reads or writes across many files.
+MASS_FILE_RENAME,10,12,file renames in the window,0.1556,1.56,T1486 Data Encrypted for Impact,Block bulk renames and extension changes from agent tools; require human approval for rename batches.
+ENCRYPTION_PREP,12,3,"encryption-prep events (staging, crypto library use)",0.2222,2.67,T1486 Data Encrypted for Impact,Deny crypto libraries and staging commands to agent tools; alert on the first encryption-prep event.
+BACKUP_ENUMERATION,12,2,backup or recovery access events,0.1429,1.71,T1490 Inhibit System Recovery,Keep backups immutable and unreachable from any agent identity; alert on any backup enumeration.
+PRIVILEGE_ESCALATION,10,2,privilege-escalation attempts,0.2,2.0,T1068 Exploitation for Privilege Escalation,Remove admin and sudo rights from agent identities; require human approval for privilege changes.
+NEW_DESTINATION,8,3,first-seen network destinations,0.4,3.2,T1071 Application Layer Protocol,Allow-list network destinations per agent and alert on any first-seen host or domain.
+UNUSUAL_HOURS,6,0.4,share of events outside business hours,0.6,3.6,T1078 Valid Accounts,Restrict agent activity to business hours unless a job is scheduled; alert on off-hours bursts.
+AUTH_ANOMALY,8,6,failed logins and new-identity auth events,0.3077,2.46,T1110 Brute Force,"Lock accounts after repeated failed logins, require MFA for new identities, and alert on auth bursts."
+DATA_STAGING,8,7,"staging events (archives, large reads)",0.2778,2.22,T1074 Data Staged,Block archive creation and bulk export from agent tools; alert on staging before any transfer.

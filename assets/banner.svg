@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+<rect width="1280" height="320" fill="#0b1220"/>
+<circle cx="220" cy="160" r="34" fill="#f59e0b"/>
+<circle cx="220" cy="160" r="70" fill="none" stroke="#f59e0b" stroke-width="3" opacity="0.6"/>
+<circle cx="220" cy="160" r="110" fill="none" stroke="#e11d48" stroke-width="3" opacity="0.45"/>
+<circle cx="330" cy="80" r="14" fill="#38bdf8"/><circle cx="350" cy="230" r="14" fill="#38bdf8"/>
+<line x1="220" y1="160" x2="330" y2="80" stroke="#94a3b8" stroke-width="3"/>
+<line x1="220" y1="160" x2="350" y2="230" stroke="#94a3b8" stroke-width="3"/>
+<text x="430" y="140" font-family="sans-serif" font-size="46" font-weight="bold" fill="#f8fafc">Ransomware Early Warning</text>
+<text x="430" y="195" font-family="sans-serif" font-size="46" font-weight="bold" fill="#f8fafc">Signal Scorer</text>
+<text x="430" y="245" font-family="sans-serif" font-size="24" fill="#94a3b8">See the attack forming, before anything is encrypted.</text>
+</svg>
